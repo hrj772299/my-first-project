@@ -578,11 +578,11 @@ export const DOMESTIC_UNIVERSAL_SECTIONS: DomesticTableSection[] = [
           {
             rateDisplay: '3%',
             rateValue: 3,
-            capText: '約 NT$33,334／帳單期',
-            summary: '指定 momo 通路。短期提高上限另見優惠。',
+            capText: '約 NT$66,667／帳單期（2026/10–2027/1 限時 2,000 mo 幣；常態 NT$33,334）',
+            summary: '指定 momo 通路（2026/10–2027/1 調高上限至 2,000 mo 幣；達上限後 0%）。',
             details: [
-              '店外合格一般消費 1% 現金，momo 店內按自己的 mo 幣方案，不同通路分開算。',
-              '符合條款的 momo 通路 3% mo 幣，留意商品頁排除項目。',
+              '店外合格一般消費 1% 現金，momo 通路依 2026/10–2027/1 結帳帳單規定上限暫升為 2,000 mo 幣（常態 1,000 mo 幣）。',
+              '依官網舉例二，momo 通路達當期 mo 幣上限後不再回饋（0%，不給店外 1%），且 momo 分期交易不回饋。',
               '年費：牌告 NT$1,800。次年年刷滿 NT$6 萬或 12 次免；2026 年底前另可電子帳單等方式免。',
             ],
             links: [
@@ -592,8 +592,8 @@ export const DOMESTIC_UNIVERSAL_SECTIONS: DomesticTableSection[] = [
               },
             ],
             calcRule: {
-              baseRate: 0.01,
-              tiers: [{ bonusRate: 0.02, capSpendTwd: 33334 }],
+              baseRate: 0,
+              tiers: [{ bonusRate: 0.03, capSpendTwd: 66667 }],
             },
           },
         ],
@@ -602,7 +602,7 @@ export const DOMESTIC_UNIVERSAL_SECTIONS: DomesticTableSection[] = [
         id: 'tcb-icash-online',
         name: '合作金庫夢想藍 icash 卡',
         redemption: '刷卡金，折抵帳單',
-        period: '官網未列截止日',
+        period: '至 2026-12-31',
         tiers: [
           {
             rateDisplay: '3%',
@@ -610,7 +610,7 @@ export const DOMESTIC_UNIVERSAL_SECTIONS: DomesticTableSection[] = [
             capText: 'NT$7,500／帳單期',
             summary: '銀行認列的合格網購。',
             details: [
-              '國內一般 1%，無最低消費門檻。銀行判定的合格網購再加碼。',
+              '國內一般 1%，無最低消費門檻。銀行判定的合格網購再加碼（活動期間 2026/7/1–2026/12/31）。',
               '一般網購 3%＝1%＋2%，不必另開指定帳戶。實體購物不當作網購。',
               '年費：牌告 NT$1,800。電子帳單免，或前一年刷滿 NT$8 萬或 8 筆。',
             ],

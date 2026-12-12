@@ -395,21 +395,25 @@ export const SOURCE_GROUPS: SourceGroup[] = [
     ],
     items: [
       {
-        text: '高利活儲｜LINE Bank 口袋帳戶。待核對 1.5% 年利率、3,000 萬元上限及 2027/06/30 效期。',
+        text: '高利活儲｜華南銀行 SnY 數位帳戶（2026 當期 2.3%）。官網 115sny-new 逾時、115sny 無內容，待取得 2026 原始文字條款；2027 新制（1.8%／證券戶 2.3%）已核實。',
         links: [
           {
             text: '第三方線索',
             href: 'https://www.beurlife.com/2018/11/best-digital-bank-deposit-fund-pay.html',
           },
           {
-            text: '銀行公告頁',
-            href: 'https://www.linebank.com.tw/notice/events/1192520',
+            text: '2027 官網公告',
+            href: 'https://www.hncb.com.tw/wps/portal/HNCB/msg/co-management/pb-best-offer/c1/t1/116sny-new',
           },
         ],
       },
       {
-        text: '高利活儲｜將來銀行新戶 N 倍券。待核對 16.8% 年利率、8 天計息及適用資格。',
+        text: '高利活儲｜陽信銀行 iSunny 數位帳戶。官網活動頁採純圖片彈窗，缺乏純文字條款細則，加碼疊加條件仍待核實。',
         links: [
+          {
+            text: '銀行活動頁（圖片）',
+            href: 'https://www.sunnybank.com.tw/activityevent/2026Horse_year/web.html',
+          },
           {
             text: '第三方線索',
             href: 'https://www.beurlife.com/2018/11/best-digital-bank-deposit-fund-pay.html',

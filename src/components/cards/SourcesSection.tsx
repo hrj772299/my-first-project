@@ -21,7 +21,7 @@ export default function SourcesSection({
           <h2 className={styles.sheetTitle}>查核來源</h2>
           <p className={styles.sheetSubtitle}>
             收錄各銀行信用卡權益頁、卡組織貴賓室公告與高利活儲官方條款（最後查核
-            2026-12-09）。
+            2026-12-12）。
           </p>
         </div>
       </div>
