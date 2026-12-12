@@ -153,7 +153,7 @@ export const FLIGHT_CARDS: CardRankingItem[] = [
   },
   {
     id: 'flight-chb-fun',
-    name: '彰銀商旅御璽 Fun 心卡',
+    name: '彰銀 Visa 商旅御璽 Fun 心卡',
     redemption: '刷卡金',
     period: '至 2026-12-31',
     tiers: [
@@ -162,8 +162,10 @@ export const FLIGHT_CARDS: CardRankingItem[] = [
         rateValue: 5,
         capText: '約 NT$11,364／月',
         summary:
-          '華航、長榮、星宇、台灣虎航臨櫃或官網。當月新增單筆滿 NT$2,000 且每月登錄，限 500 名。4.4% 加碼上限 NT$500。',
-        details: ['基本 0.6%＋加碼 4.4%（上限 NT$500／月）。'],
+          '華航、長榮、星宇、台灣虎航臨櫃或官網直刷（排除 LINE Pay、街口等行動／第三方支付）。當月單筆滿 NT$2,000 且每月登錄限 500 名。',
+        details: [
+          '基本 0.6%＋加碼 4.4%；官網 Note 3 與範例 2 明訂加碼上限 NT$500／月（5% 封頂約 NT$11,364），僅列 Visa 商旅御璽 Fun 心卡。',
+        ],
         links: [
           {
             text: '銀行條款',
@@ -235,8 +237,10 @@ export const FLIGHT_CARDS: CardRankingItem[] = [
         rateValue: 3.3,
         capText: '永久信用額度＋NT$30 萬／帳單期',
         summary:
-          'LEVEL2 切玩旅刷。華航、長榮、星宇、台灣虎航、日本航空、樂桃、酷航等指定航空公司臨櫃或官網。另有指定旅行社，第三方訂票依各通路條款認列。',
-        details: ['須在 Richart Life 切換「玩旅刷」並達 LEVEL2。'],
+          'LEVEL2 切玩旅刷。華航、長榮、星宇、台灣虎航、日本航空、樂桃、酷航等 15 家指定航空與外幣；限實體卡／AP／GP／SP／台新 Pay，不含 LINE Pay 等。',
+        details: [
+          '須於 Richart Life 切換「玩旅刷」並達 LEVEL2，主權益及電子帳單免年費已延至 2027-12-31。',
+        ],
         links: [
           {
             text: '銀行條款',
@@ -404,11 +408,11 @@ export const LOUNGE_CARDS: LoungeCardItem[] = [
     name: '玉山星宇航空商務鈦金卡',
     url: 'https://www.esunbank.com/zh-tw/personal/credit-card/benefit/vip-room',
     annualFee: 'NT$1,200／年',
-    taiwanOutbound: '台灣去程的指定機場餐廳需與貴賓室分開確認',
+    taiwanOutbound: '僅含臺灣機場指定餐廳（不含臺灣機場貴賓室）',
     taiwanOutboundEligible: true,
-    japanReturn: '本人達標可用 U.First 指定貴賓室／餐廳，全年最多 2 次。',
+    japanReturn: '本人達標可用 U.First 海外貴賓室／餐廳或臺灣機場餐廳，全年限 2 次（每日限 1 次）。',
     freeCondition:
-      '先申請 U.First 電子卡。60 天內同卡消費滿 NT$30,000 且含國際機票或國外團費，或符合銀行公告的其他消費門檻。',
+      '須至少 1 個工作天前於玉山 Wallet 申請 U.First 電子卡。60 天內同卡消費滿 NT$30,000 且含國際機票／國外團費，或 180 天內一般消費滿 NT$20 萬。',
     validity: '2026-12-31',
   },
 ];
@@ -822,7 +826,7 @@ export const KOREA_MOBILE_PAY_ITEMS: KoreaMobilePayItem[] = [
     capText: '約 NT$2,000／月',
     redemption: 'LINE POINTS',
     summary:
-      'LINE Pay。指定吃喝補給店。活動 5%（100 點）＋Visa 加碼 10%（200 點）＋指定卡 10%（含卡片原回饋，額外 7.2% 上限 144 點）。須同意行銷資訊提供政策。各加碼有總量限制，額滿即停。',
+      'LINE Pay。指定吃喝補給店 Visa 版合計 25%（5%＋10%＋10%，額外 7.2% 上限 144 點）；JCB 版僅吃喝 15%（無 Visa 10%）且排除旅遊購物 8%。須同意行銷資訊提供政策，台新卡加碼已於 2026/11/15 結束。',
     links: [
       {
         text: '活動條款',
@@ -865,10 +869,10 @@ export const KOREA_MOBILE_PAY_ITEMS: KoreaMobilePayItem[] = [
     rateDisplay: '淨回饋 10.5%',
     rateSubText: '回饋 10.5% · 手續費 0%',
     rateValue: 10.5,
-    capText: '約 NT$5,715／月',
+    capText: '約 NT$5,714／階段',
     redemption: '悠遊付回饋金',
     summary:
-      '悠遊付。限韓國 TWQR 特約店家，使用 App 付款碼。每月上限 NT$600，活動總量用完即止。',
+      '悠遊付錢包／銀行帳戶（不適用信用卡）。限韓國 TWQR 特約店家（對店員說 Paybooc），免 1.5% 費實領最高 12%；12 月拆 12/1–12/23 與 12/24–12/31 兩階段，每會員每階段上限 NT$600（全月最高 NT$1,200）。',
     links: [
       {
         text: '活動條款',
@@ -891,14 +895,14 @@ export const KOREA_MOBILE_PAY_ITEMS: KoreaMobilePayItem[] = [
     capText: '銀行加碼 NT$2,000／週',
     redemption: '全點',
     summary:
-      '全支付。限韓國 ZeroPay／HIVEX 合作店。3.5% 一般回饋＋5% 銀行加碼，加碼每週上限 100 全點，另有總量限制。',
+      '全支付。限韓國 ZeroPay／HIVEX 合作店。3.5% 一般回饋＋5% 銀行加碼（國泰／將來帳戶週加碼延至 2027-01-03，每週上限 100 全點），另有總量限制，消費前確認 App 額滿公告。',
     links: [
       {
         text: '活動條款',
         href: 'https://marketing.pxpayplus.com/pxplus_marketing_page/KoreaEvent',
       },
     ],
-    period: '2026-12-31',
+    period: '2027-01-03',
     calcRule: {
       baseRate: 0,
       tiers: [

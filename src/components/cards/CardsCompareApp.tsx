@@ -384,7 +384,7 @@ export default function CardsCompareApp() {
           </div>
 
           <div className={styles.topMetaCluster}>
-            <span className={styles.topVerifyBadge}>最後查核 2026-12-09</span>
+            <span className={styles.topVerifyBadge}>最後查核 2026-12-12</span>
             <button
               type="button"
               onClick={() => scrollToElement('sources')}
@@ -492,7 +492,7 @@ export default function CardsCompareApp() {
                       <h2 className={styles.sheetTitle}>{section.title}</h2>
                       <p className={styles.sheetSubtitle}>
                         {idx === 0
-                          ? `目前收錄 ${items.length} 張已查核且有效的卡 · 最後查核 2026-12-09`
+                          ? `目前收錄 ${items.length} 張已查核且有效的卡 · 最後查核 2026-12-12`
                           : section.subtitle}
                       </p>
                     </div>
@@ -579,7 +579,7 @@ export default function CardsCompareApp() {
               <div>
                 <h2 className={styles.sheetTitle}>買機票信用卡推薦排行榜</h2>
                 <p className={styles.sheetSubtitle}>
-                  最後查核 2026-12-09 ・ 依達標回饋率排序 ·
+                  最後查核 2026-12-12 ・ 依達標回饋率排序 ·
                   比較航空公司官網／臨櫃與指定旅行社機票交易（海外交易手續費依實際結算幣別與發卡行條款另計）。
                 </p>
               </div>
@@ -619,7 +619,7 @@ export default function CardsCompareApp() {
               <div>
                 <h2 className={styles.sheetTitle}>日本當地消費信用卡排行榜</h2>
                 <p className={styles.sheetSubtitle}>
-                  最後查核 2026-12-09 ・ 依淨回饋率排序 ·
+                  最後查核 2026-12-12 ・ 依淨回饋率排序 ·
                   淨回饋已扣除海外交易手續費，年費、方案費及匯率差額另計。
                 </p>
               </div>
@@ -668,7 +668,7 @@ export default function CardsCompareApp() {
                     韓國當地消費信用卡排行榜（韓元刷卡）
                   </h2>
                   <p className={styles.sheetSubtitle}>
-                    最後查核 2026-12-09 ・ 韓元刷卡依淨回饋率排序 ·
+                    最後查核 2026-12-12 ・ 韓元刷卡依淨回饋率排序 ·
                     刷卡淨回饋扣除海外交易手續費，年費、方案費及匯差另計。Apple
                     Pay 依各卡條款及店家設備。
                   </p>
@@ -753,7 +753,7 @@ export default function CardsCompareApp() {
 
       <footer className={styles.footer}>
         <div className={styles.footerInner}>
-          <span>信用卡高活儲比較網 · 最後查核 2026-12-09</span>
+          <span>信用卡高活儲比較網 · 最後查核 2026-12-12</span>
           <span>
             試算結果依各銀行及卡組織公告條款估算，實際核卡資格、活動登錄名額與入帳點數請以銀行最新公告為準。
           </span>

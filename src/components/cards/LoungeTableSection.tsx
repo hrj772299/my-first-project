@@ -14,7 +14,7 @@ export default function LoungeTableSection({ items }: LoungeTableSectionProps) {
         <div>
           <h2 className={styles.sheetTitle}>日本旅遊｜免費貴賓室信用卡比較</h2>
           <p className={styles.sheetSubtitle}>
-            最後查核 2026-12-09 ・ 依方案清單順序 · 比較一人入場的年費、免費次數與去回程適用條件。
+            最後查核 2026-12-12 ・ 依方案清單順序 · 比較一人入場的年費、免費次數與去回程適用條件。
           </p>
         </div>
         <span className={styles.sheetCount}>共 {items.length} 張卡</span>

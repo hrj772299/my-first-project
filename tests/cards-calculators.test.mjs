@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { DEPOSIT_SCHEMES } from '../src/data/cards/deposits.ts';
+import { DOMESTIC_UNIVERSAL_SECTIONS } from '../src/data/cards/domestic.ts';
 import {
   compareUnicardPlans,
   estimateCardCashback,
@@ -169,3 +170,32 @@ test('estimateDepositInterest handles minimum balance thresholds and 90-day prom
   assert.equal(richartNew90.estimatedInterestTwd, 834);
   assert.equal(richartNew90.promoDays, 87);
 });
+
+test('fubon-momo-online reflects 2026/10-2027/1 2,000 mo-coin cap and 0% above cap', () => {
+  const onlineSection = DOMESTIC_UNIVERSAL_SECTIONS.find(
+    (sec) => sec.id === 'online-shopping',
+  );
+  assert.ok(onlineSection, 'Missing online-shopping section');
+  const momo = onlineSection.items.find((item) => item.id === 'fubon-momo-online');
+  assert.ok(momo?.tiers?.[0]?.calcRule, 'Missing fubon-momo-online calcRule');
+  const rule = momo.tiers[0].calcRule;
+
+  assert.deepEqual(estimateCardCashback(rule, 10000), {
+    rewardTwd: 300,
+    effectiveRatePct: 3,
+    capped: false,
+  });
+
+  assert.deepEqual(estimateCardCashback(rule, 66667), {
+    rewardTwd: 2000,
+    effectiveRatePct: 3,
+    capped: false,
+  });
+
+  assert.deepEqual(estimateCardCashback(rule, 80000), {
+    rewardTwd: 2000,
+    effectiveRatePct: 2.5,
+    capped: true,
+  });
+});
+
