@@ -392,7 +392,7 @@ export default function CardsCompareApp() {
             >
               查核來源
             </button>
-            <Link href="/" className={styles.backDemoLink}>
+            <Link href="/demo" className={styles.backDemoLink}>
               回到示範比價頁
             </Link>
           </div>
