@@ -17,9 +17,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: '比價誌 PriceIndex TW｜台灣即時商品比價網',
+  title: '信用卡高活儲比較網｜國內、日韓刷卡與高利活儲快查',
   description:
-    '跨通路即時比較 PChome 24h、momo 購物網、蝦皮商城與 Yahoo 購物中心含運總價，快速找出最低入手價。',
+    '比較台灣國內高回饋信用卡、機票與日本免費機場貴賓室、日韓當地消費淨回饋與台幣高利活儲試算，完整標註銀行官方條款查核來源。',
 };
 
 export default function RootLayout({ children }: LayoutProps<'/'>) {
