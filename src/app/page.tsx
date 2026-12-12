@@ -1,5 +1,5 @@
-import { redirect } from 'next/navigation';
+import CardsCompareApp from '@/components/cards/CardsCompareApp';
 
 export default function HomePage() {
-  redirect('/cards');
+  return <CardsCompareApp />;
 }
