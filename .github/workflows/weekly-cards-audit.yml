@@ -30,7 +30,7 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Run typecheck and unit tests
-        run: pnpm typecheck && pnpm test
+        run: pnpm exec next typegen && pnpm typecheck && pnpm test
 
       - name: Run weekly cards audit
         id: audit
