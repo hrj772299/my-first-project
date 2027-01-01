@@ -10,16 +10,16 @@ export const FLIGHT_CARDS: CardRankingItem[] = [
     id: 'flight-cathay-shopee',
     name: '國泰蝦皮購物聯名卡',
     redemption: '蝦幣，蝦皮消費折抵',
-    period: '至 2026-12-31',
+    period: '至 2027-03-31',
     tiers: [
       {
         rateDisplay: '7%',
         rateValue: 7,
         capText: '約 NT$46,154／每波',
         summary:
-          '第二波消費期間 10/1–12/31，須於 12/22 16:00–12/24 23:59 登錄，限 10,000 名。指定航空含長榮、華航、星宇、台灣虎航、亞洲航空、國泰，另有指定旅行社。6.5% 加碼上限 3,000 蝦幣，共用於全活動通路。',
+          '2027 第一波消費期間 1/1–3/31，須於 3/23–3/25 登錄，限 10,000 名（第二波 4/1–6/30，6/23–6/25 登錄）。指定航空含長榮、華航、星宇、台灣虎航、亞洲航空、國泰，另有指定旅行社。6.5% 加碼上限 3,000 蝦幣，共用於全活動通路。',
         details: [
-          '基本 0.5% 無上限，第二波活動加碼 6.5%（上限 3,000 蝦幣／波），合計最高 7%。',
+          '基本 0.5% 無上限，當波活動加碼 6.5%（上限 3,000 蝦幣／波），合計最高 7%。',
         ],
         links: [
           {
@@ -38,7 +38,7 @@ export const FLIGHT_CARDS: CardRankingItem[] = [
     id: 'flight-sinopac-dawho',
     name: '永豐 DAWHO 大戶卡',
     redemption: '匯入大戶數位帳戶',
-    period: '至 2026-12-31',
+    period: '至 2027-06-30',
     tiers: [
       {
         tierLabel: '大戶 Plus（國外）',
@@ -51,7 +51,7 @@ export const FLIGHT_CARDS: CardRankingItem[] = [
         links: [
           {
             text: '銀行條款',
-            href: 'https://dawho.tw/hot/2026h2dawhoplus/',
+            href: 'https://dawho.tw/hot/2027h1offer/',
           },
         ],
         calcRule: {
@@ -70,7 +70,7 @@ export const FLIGHT_CARDS: CardRankingItem[] = [
         links: [
           {
             text: '銀行條款',
-            href: 'https://dawho.tw/hot/2026h2dawhoplus/',
+            href: 'https://dawho.tw/hot/2027h1offer/',
           },
         ],
         calcRule: {
@@ -84,24 +84,27 @@ export const FLIGHT_CARDS: CardRankingItem[] = [
     id: 'flight-ubot-mworld',
     name: '聯邦 M 世界卡',
     redemption: '刷卡金',
-    period: '至 2026-12-31',
+    period: '至 2027-12-31',
     tiers: [
       {
         rateDisplay: '6%',
         rateValue: 6,
-        capText: 'NT$5,000／月',
+        capText: 'NT$20,000／月',
         summary:
-          '航空交易及指定旅行社。六大場景合計最高 NT$300／月，滿額後 1%。跨兩個以上指定場景且月累積滿 NT$10,000 另贈 NT$750，每月一次、活動期間最多三次。',
-        details: ['6% 回饋（含基本 1%＋加碼 5%，加碼上限 NT$250～300／月）。'],
+          '7 大指定通路（含航空、旅行社、AI 與串流、售票系統、高鐵等）最高 6%，月回饋上限 NT$1,200，達上限後按國內外原始回饋計算。AI／串流單筆滿 NT$159 登錄再加 5%（月上限 100／限量 6,000 名）。',
+        details: [
+          '6% 回饋（含基本 1%＋加碼 5%，月回饋上限 NT$1,200，約刷 NT$20,000 封頂）。',
+          '年費：正卡 NT$3,600／附卡 NT$1,800 無減免機制（含機場接送 2 次／年、貴賓室 2 次／年）。',
+        ],
         links: [
           {
             text: '銀行條款',
-            href: 'https://activity.ubot.com.tw/MWorldcard/index.htm',
+            href: 'https://activity.ubot.com.tw/2027Mcard/index.htm',
           },
         ],
         calcRule: {
           baseRate: 0.01,
-          tiers: [{ bonusRate: 0.05, capSpendTwd: 5000 }],
+          tiers: [{ bonusRate: 0.05, capSpendTwd: 20000 }],
         },
       },
     ],
@@ -110,7 +113,7 @@ export const FLIGHT_CARDS: CardRankingItem[] = [
     id: 'flight-sinopac-dual',
     name: '永豐幣倍卡',
     redemption: '現金回饋',
-    period: '至 2026-12-31',
+    period: '至 2027-06-30',
     tiers: [
       {
         tierLabel: '國外消費',
@@ -152,38 +155,10 @@ export const FLIGHT_CARDS: CardRankingItem[] = [
     ],
   },
   {
-    id: 'flight-chb-fun',
-    name: '彰銀 Visa 商旅御璽 Fun 心卡',
-    redemption: '刷卡金',
-    period: '至 2026-12-31',
-    tiers: [
-      {
-        rateDisplay: '5%',
-        rateValue: 5,
-        capText: '約 NT$11,364／月',
-        summary:
-          '華航、長榮、星宇、台灣虎航臨櫃或官網直刷（排除 LINE Pay、街口等行動／第三方支付）。當月單筆滿 NT$2,000 且每月登錄限 500 名。',
-        details: [
-          '基本 0.6%＋加碼 4.4%；官網 Note 3 與範例 2 明訂加碼上限 NT$500／月（5% 封頂約 NT$11,364），僅列 Visa 商旅御璽 Fun 心卡。',
-        ],
-        links: [
-          {
-            text: '銀行條款',
-            href: 'https://www.bankchb.com/frontend/bonusDetail.jsp?id=3403',
-          },
-        ],
-        calcRule: {
-          baseRate: 0.006,
-          tiers: [{ bonusRate: 0.044, capSpendTwd: 11364 }],
-        },
-      },
-    ],
-  },
-  {
     id: 'flight-esun-unicard',
     name: '玉山 Unicard',
     redemption: '玉山 e point，折抵符合資格的消費',
-    period: '至 2026-12-31',
+    period: '至 2027-06-30',
     tiers: [
       {
         tierLabel: 'UP 選',
@@ -191,7 +166,7 @@ export const FLIGHT_CARDS: CardRankingItem[] = [
         rateValue: 4.5,
         capText: '約 NT$142,858／月',
         summary:
-          '華航、長榮、日本航空、台灣虎航、樂桃、酷航直購。電子帳單＋玉山自扣，UP 選每月 149 點或符合免訂閱資格。指定旅行社以銀行另列通路為準。',
+          '華航、長榮、日本航空、台灣虎航、樂桃、酷航直購。電子帳單＋玉山自扣，UP 選每月 199 點或符合免訂閱資格。指定旅行社以銀行另列通路為準。',
         details: ['基本 1%＋UP 選加碼 3.5%（每月上限 5,000 點）。'],
         links: [
           {
@@ -202,7 +177,7 @@ export const FLIGHT_CARDS: CardRankingItem[] = [
         calcRule: {
           baseRate: 0.01,
           tiers: [{ bonusRate: 0.035, capSpendTwd: 142857 }],
-          monthlyFeeTwd: 149,
+          monthlyFeeTwd: 199,
         },
       },
       {
@@ -258,15 +233,15 @@ export const FLIGHT_CARDS: CardRankingItem[] = [
     id: 'flight-first-business',
     name: '一銀商旅卡',
     redemption: '刷卡金',
-    period: '至 2026-12-31',
+    period: '至 2027-06-30',
     tiers: [
       {
         rateDisplay: '3%',
         rateValue: 3,
         capText: 'NT$10,000／帳單期',
         summary:
-          '個人御璽商旅卡、鈦金商旅卡及雙幣卡適用。航空公司購票須符合指定交易代碼。須登錄，限 15,000 名，自登錄成功當月起計算，精選通路共用 NT$300。',
-        details: ['需先登錄，精選通路共用每月 NT$300 回饋上限。'],
+          '個人御璽商旅卡、鈦金商旅卡及雙幣卡適用。航空公司購票須符合指定交易代碼。須登錄，自登錄成功當月起計算、恕不回溯（2027 活動頁未載明名額上限），精選通路共用 NT$300。',
+        details: ['需先登錄，精選通路共用每期 NT$300 回饋上限，恕不回溯。'],
         links: [
           {
             text: '銀行條款',
@@ -284,7 +259,7 @@ export const FLIGHT_CARDS: CardRankingItem[] = [
     id: 'flight-fubon-costco',
     name: '富邦 Costco 聯名卡',
     redemption: '好多金，好市多消費折抵',
-    period: '至 2026-12-31',
+    period: '至 2027-06-30',
     tiers: [
       {
         rateDisplay: '3%',
@@ -310,7 +285,7 @@ export const FLIGHT_CARDS: CardRankingItem[] = [
     id: 'flight-cathay-cube',
     name: '國泰 CUBE 卡',
     redemption: '小樹點',
-    period: '至 2026-12-31',
+    period: '至 2027-06-30',
     tiers: [
       {
         rateDisplay: '3%',
@@ -318,7 +293,10 @@ export const FLIGHT_CARDS: CardRankingItem[] = [
         capText: '交易當日信用額度＋NT$50 萬／月',
         summary:
           '切換趣旅行，限指定航空公司及旅行社。回饋依權益等級和銀行認列通路。',
-        details: ['LEVEL 2 以上切換「趣旅行」享 3% 小樹點回饋。'],
+        details: [
+          'LEVEL 2 以上切換「趣旅行」享 3% 小樹點回饋。',
+          '2027H1 起 Booking.com 與 Airbnb 已退出趣旅行，國內飯店縮減為指定 10 家。',
+        ],
         links: [
           {
             text: '銀行條款',
@@ -328,6 +306,34 @@ export const FLIGHT_CARDS: CardRankingItem[] = [
         calcRule: {
           baseRate: 0.003,
           tiers: [{ bonusRate: 0.027, capSpendTwd: 500000 }],
+        },
+      },
+    ],
+  },
+  {
+    id: 'flight-chb-fun',
+    name: '彰銀 Visa 商旅御璽 Fun 心卡',
+    redemption: '刷卡金',
+    period: '至 2027-06-30',
+    tiers: [
+      {
+        rateDisplay: '2.8%',
+        rateValue: 2.8,
+        capText: '上限 NT$500／月（加碼 2.2% 封頂約 NT$22,727）',
+        summary:
+          '華航、長榮、星宇、台灣虎航、臺鐵、高鐵等指定交通／飛航通路，當月單筆滿 NT$1,000 且每月登錄限 500 名。',
+        details: [
+          '2027H1 調降為最高 2.8%（含卡片基本 0.6%＋加碼 2.2%，每月每戶回饋上限 NT$500；若含基本計算則封頂約 NT$17,857，試算暫依 2026 慣例以加碼 2.2% 計算封頂約 NT$22,727）。',
+        ],
+        links: [
+          {
+            text: '銀行條款',
+            href: 'https://www.bankchb.com/frontend/bonusDetail.jsp?id=3858',
+          },
+        ],
+        calcRule: {
+          baseRate: 0.006,
+          tiers: [{ bonusRate: 0.022, capSpendTwd: 22727 }],
         },
       },
     ],
@@ -413,7 +419,7 @@ export const LOUNGE_CARDS: LoungeCardItem[] = [
     japanReturn: '本人達標可用 U.First 海外貴賓室／餐廳或臺灣機場餐廳，全年限 2 次（每日限 1 次）。',
     freeCondition:
       '須至少 1 個工作天前於玉山 Wallet 申請 U.First 電子卡。60 天內同卡消費滿 NT$30,000 且含國際機票／國外團費，或 180 天內一般消費滿 NT$20 萬。',
-    validity: '2026-12-31',
+    validity: '2027-12-31',
   },
 ];
 
@@ -426,21 +432,45 @@ export const JAPAN_SPEND_CARDS: OverseasCardItem[] = [
     netRateDisplay: '淨回饋 7%',
     netRateSubText: '回饋 8.5% · 手續費 1.5%',
     netRateValue: 7,
-    capText: '約 NT$8,334／帳單期',
+    capText: '約 NT$6,667／帳單期',
     redemption: '現金折抵',
     conditionSummary:
-      '日圓刷卡。限合格日本指定商店，須登錄。日本一般 2.5%＋指定店 6%，加碼上限 NT$500／帳單期。',
+      '日圓刷卡。限合格日本指定商店，須登錄（活動期間僅需登錄 1 次）。日本一般 2.5%＋指定店 6%，加碼上限 NT$400／帳單期（與日本 PayPay、韓國、台灣指定商店共用）。',
     links: [
       {
         text: '銀行條款',
         href: 'https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/kumamon_card',
       },
     ],
-    period: '2026-12-31',
+    period: '2027-03-31',
     calcRule: {
       baseRate: 0.01, // 2.5% - 1.5%
-      tiers: [{ bonusRate: 0.06, capSpendTwd: 8334 }],
-      note: '淨回饋計入 1.5% 海外手續費（一般 1% 淨回饋無上限＋指定 6% 上限 NT$500）',
+      tiers: [{ bonusRate: 0.06, capSpendTwd: 6667 }],
+      note: '淨回饋計入 1.5% 海外手續費（一般 1% 淨回饋無上限＋指定 6% 上限 NT$400，逐筆無條件捨去）',
+    },
+  },
+  {
+    id: 'jp-kumamon-paypay',
+    name: '玉山熊本熊卡',
+    subLabel: 'PayPay 掃碼',
+    paymentTags: ['paypay'],
+    netRateDisplay: '淨回饋 6%',
+    netRateSubText: '回饋 6% · 手續費 0%',
+    netRateValue: 6,
+    capText: '約 NT$6,667／帳單期',
+    redemption: '現金折抵',
+    conditionSummary:
+      'PayPay。玉山 Wallet 綁卡掃 PayPay，臺幣扣款，免收 1.5% 海外手續費。需登錄 1 次，與台日韓指定商店共用 NT$400／帳單期上限；不享日本一般 2.5% 或台灣 0.5%。',
+    links: [
+      {
+        text: '銀行條款',
+        href: 'https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/kumamon_card',
+      },
+    ],
+    period: '2027-03-31',
+    calcRule: {
+      baseRate: 0,
+      tiers: [{ bonusRate: 0.06, capSpendTwd: 6667 }],
     },
   },
   {
@@ -460,34 +490,10 @@ export const JAPAN_SPEND_CARDS: OverseasCardItem[] = [
         href: 'https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/dual-currency-card.html',
       },
     ],
-    period: '2026-12-31',
+    period: '2027-06-30',
     calcRule: {
       baseRate: 0.005, // 2% - 1.5%
       tiers: [{ bonusRate: 0.04, capSpendTwd: 20000 }],
-    },
-  },
-  {
-    id: 'jp-kumamon-paypay',
-    name: '玉山熊本熊卡',
-    subLabel: 'PayPay 掃碼',
-    paymentTags: ['paypay'],
-    netRateDisplay: '淨回饋 3.5%',
-    netRateSubText: '回饋 3.5% · 手續費 0%',
-    netRateValue: 3.5,
-    capText: '約 NT$2,858／季',
-    redemption: '現金折抵',
-    conditionSummary:
-      'PayPay。玉山 Wallet 綁卡掃 PayPay，臺幣扣款，每季最多 NT$100。廣告的 5% 含免收 1.5% 手續費。',
-    links: [
-      {
-        text: '銀行條款',
-        href: 'https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/kumamon_card',
-      },
-    ],
-    period: '2026-12-31',
-    calcRule: {
-      baseRate: 0,
-      tiers: [{ bonusRate: 0.035, capSpendTwd: 2858 }],
     },
   },
   {
@@ -500,19 +506,19 @@ export const JAPAN_SPEND_CARDS: OverseasCardItem[] = [
     capText: '約 NT$142,858／月',
     redemption: '玉山 e point',
     conditionSummary:
-      '日圓刷卡。日本實體店用實體卡或 Apple Pay 感應，並以日圓結帳。須電子帳單及玉山自扣，另需每月 149 點或符合免訂閱條件。',
+      '日圓刷卡。日本實體店用實體卡或 Apple Pay 感應，並以日圓結帳。須電子帳單及玉山自扣，另需每月 199 點或符合免訂閱條件。',
     links: [
       {
         text: '銀行條款',
         href: 'https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/unicard',
       },
     ],
-    period: '2026-12-31',
+    period: '2027-06-30',
     calcRule: {
       baseRate: -0.005, // 1% - 1.5%
       tiers: [{ bonusRate: 0.035, capSpendTwd: 142857 }],
-      monthlyFeeTwd: 149,
-      note: '已扣 1.5% 手續費與每月 149 點訂閱成本（若達免訂閱門檻可再省 149）',
+      monthlyFeeTwd: 199,
+      note: '已扣 1.5% 手續費與每月 199 點訂閱成本（若達免訂閱門檻可再省 199）',
     },
   },
   {
@@ -532,7 +538,7 @@ export const JAPAN_SPEND_CARDS: OverseasCardItem[] = [
         href: 'https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/unicard',
       },
     ],
-    period: '2026-12-31',
+    period: '2027-06-30',
     calcRule: {
       baseRate: -0.005, // 1% - 1.5%
       tiers: [{ bonusRate: 0.025, capSpendTwd: 40000 }],
@@ -577,7 +583,7 @@ export const JAPAN_SPEND_CARDS: OverseasCardItem[] = [
         href: 'https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/kumamon_card',
       },
     ],
-    period: '2026-12-31',
+    period: '2027-06-30',
     calcRule: {
       baseRate: 0.01,
     },
@@ -612,23 +618,23 @@ export const KOREA_SPEND_CARDS: OverseasCardItem[] = [
     id: 'kr-ctbc-uniopen',
     name: '中信 uniopen 聯名卡',
     paymentTags: ['krw-card'],
-    netRateDisplay: '淨回饋 9.5%',
-    netRateSubText: '回饋 11% · 手續費 1.5%',
-    netRateValue: 9.5,
-    capText: 'NT$6,250／月',
+    netRateDisplay: '淨回饋 4.5%',
+    netRateSubText: '回饋 6% · 手續費 1.5%',
+    netRateValue: 4.5,
+    capText: 'NT$13,333／月',
     redemption: 'OPENPOINT',
     conditionSummary:
-      '韓元刷卡。韓國實體店韓元交易，實體卡或 Apple Pay 等感應。免登錄、免領券。3% 國外實體回饋＋8% 加碼（500 點／月）。',
+      '韓元刷卡。韓國實體店韓元交易，實體卡或 Apple Pay 等感應。免切換、免領券。國外一般 2%＋國外實體 1%（無上限）＋國外實體加碼 3%（上限 400 點／月）；另星巴克／Olive Young／新羅免稅等海外精選再加碼。',
     links: [
       {
         text: '銀行條款',
         href: 'https://mkt.ctbcbank.com/long/creditcard/N2025052600033_01/index.html',
       },
     ],
-    period: '2026-12-31',
+    period: '2027-06-30',
     calcRule: {
       baseRate: 0.015, // 3% - 1.5%
-      tiers: [{ bonusRate: 0.08, capSpendTwd: 6250 }],
+      tiers: [{ bonusRate: 0.03, capSpendTwd: 13333 }],
     },
   },
   {
@@ -648,7 +654,7 @@ export const KOREA_SPEND_CARDS: OverseasCardItem[] = [
         href: 'https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/dual-currency-card.html',
       },
     ],
-    period: '2026-12-31',
+    period: '2027-06-30',
     calcRule: {
       baseRate: 0.005, // 2% - 1.5%
       tiers: [{ bonusRate: 0.04, capSpendTwd: 20000 }],
@@ -664,14 +670,14 @@ export const KOREA_SPEND_CARDS: OverseasCardItem[] = [
     capText: '約 NT$33,334／季',
     redemption: '現金或 LINE POINTS',
     conditionSummary:
-      '韓元刷卡。韓國實體交易單筆滿 NT$1,000，須成功登錄，每季限量 6 萬名。額外 3% 加碼上限 NT$1,000／季。',
+      '韓元刷卡。韓國實體交易單筆滿 NT$1,000，須成功登錄，每季限量 6 萬名。額外 3% 加碼上限 NT$1,000／季。（⏳ 2027-01-01 官網尚未公告 2027 日韓泰新制，暫保留 2026Q4 紀錄供參考）',
     links: [
       {
         text: '銀行條款',
         href: 'https://www.fubon.com/banking/personal/credit_card/all_card/omiyage/omiyage.htm',
       },
     ],
-    period: '2026-12-31',
+    period: '2026-12-31（2027 新制待公告）',
     calcRule: {
       baseRate: 0.015, // 3% - 1.5%
       tiers: [{ bonusRate: 0.03, capSpendTwd: 33334 }],
@@ -694,7 +700,7 @@ export const KOREA_SPEND_CARDS: OverseasCardItem[] = [
         href: 'https://www.dbs.com.tw/personal-zh/cards/dbs-credit-cards/eco-ez',
       },
     ],
-    period: '2026-12-31',
+    period: '2027-12-31',
     calcRule: {
       baseRate: -0.005, // 1% - 1.5%
       tiers: [{ bonusRate: 0.04, capSpendTwd: 15000 }],
@@ -710,18 +716,18 @@ export const KOREA_SPEND_CARDS: OverseasCardItem[] = [
     capText: '約 NT$142,858／月',
     redemption: '玉山 e point',
     conditionSummary:
-      '韓元刷卡。韓國實體韓元付款，含 Apple Pay 感應。電子帳單、玉山自扣，另需每月 149 點或符合免訂閱條件。',
+      '韓元刷卡。韓國實體韓元付款，含 Apple Pay 感應。電子帳單、玉山自扣，另需每月 199 點或符合免訂閱條件。',
     links: [
       {
         text: '銀行條款',
         href: 'https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/unicard',
       },
     ],
-    period: '2026-12-31',
+    period: '2027-06-30',
     calcRule: {
       baseRate: -0.005,
       tiers: [{ bonusRate: 0.035, capSpendTwd: 142857 }],
-      monthlyFeeTwd: 149,
+      monthlyFeeTwd: 199,
     },
   },
   {
@@ -741,7 +747,7 @@ export const KOREA_SPEND_CARDS: OverseasCardItem[] = [
         href: 'https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/unicard',
       },
     ],
-    period: '2026-12-31',
+    period: '2027-06-30',
     calcRule: {
       baseRate: -0.005,
       tiers: [{ bonusRate: 0.025, capSpendTwd: 40000 }],
@@ -801,14 +807,15 @@ export const KOREA_SPEND_CARDS: OverseasCardItem[] = [
     netRateValue: 1.5,
     capText: '無上限',
     redemption: '現金或 LINE POINTS',
-    conditionSummary: '韓元刷卡。合格韓國地區消費。這一級距免活動登錄。',
+    conditionSummary:
+      '韓元刷卡。合格韓國地區消費。這一級距免活動登錄。（⏳ 2027-01-01 官網尚未公告 2027 日韓泰新制，暫保留 2026Q4 紀錄供參考）',
     links: [
       {
         text: '銀行條款',
         href: 'https://www.fubon.com/banking/personal/credit_card/all_card/omiyage/omiyage.htm',
       },
     ],
-    period: '2026-12-31',
+    period: '2026-12-31（2027 新制待公告）',
     calcRule: {
       baseRate: 0.015,
     },
@@ -823,20 +830,43 @@ export const KOREA_MOBILE_PAY_ITEMS: KoreaMobilePayItem[] = [
     rateDisplay: '最高 25%',
     rateSubText: '未扣發卡行手續費',
     rateValue: 25,
-    capText: '約 NT$2,000／月',
+    capText: '約 NT$2,000／月（待核實）',
     redemption: 'LINE POINTS',
     summary:
-      'LINE Pay。指定吃喝補給店 Visa 版合計 25%（5%＋10%＋10%，額外 7.2% 上限 144 點）；JCB 版僅吃喝 15%（無 Visa 10%）且排除旅遊購物 8%。須同意行銷資訊提供政策，台新卡加碼已於 2026/11/15 結束。',
+      'LINE Pay。2027/1/1–3/31 指定吃喝補給店 Visa 版合計最高 25%（5%＋10%＋10% 中信 LP／賴點／DAWAY；台新卡 8%）；另 GS25 專檔 2027/1/1–2/28 最高 30%。須同意行銷資訊提供政策。⏳ 官網活動注意事項折疊區塊未能讀取，各加碼單帳號月上限與總池待核實。',
     links: [
       {
         text: '活動條款',
-        href: 'https://web-tw-pay.line.me/cms/event/template1.3/d51d21d6-a185-4b3e-90b5-c22310f98f33',
+        href: 'https://web-tw-pay.line.me/cms/event/template1.3/d8c6595a-5a73-438d-98d4-375ef1a11f73',
       },
     ],
-    period: '2026-12-31',
+    period: '2027-03-31',
     calcRule: {
       baseRate: 0.028,
       tiers: [{ bonusRate: 0.222, capSpendTwd: 2000 }],
+    },
+  },
+  {
+    id: 'kr-qr-easywallet',
+    name: '悠遊付錢包／連結銀行帳戶',
+    providerTag: 'easywallet',
+    rateDisplay: '淨回饋 18.5%',
+    rateSubText: '回饋 18.5% · 手續費 0%',
+    rateValue: 18.5,
+    capText: '約 NT$3,243／月',
+    redemption: '悠遊付回饋金',
+    summary:
+      '悠遊付錢包／銀行帳戶（不適用信用卡）。限韓國 TWQR 特約店家（Paybooc），每筆 18.5% 悠遊付回饋金＋免 1.5% 海外手續費合併最高 20%。每會員每月上限 NT$600（總上限：1 月 13 萬／2 月 15.5 萬／3 月 13 萬）；另贈樂天免稅店 $100 現金回饋券（2,000 張／月）。',
+    links: [
+      {
+        text: '活動條款',
+        href: 'https://www.easycard.com.tw/offer?cls=1506473490,1506473503,1508721809,&id=1797240484',
+      },
+    ],
+    period: '2027-03-31',
+    calcRule: {
+      baseRate: 0,
+      tiers: [{ bonusRate: 0.185, capSpendTwd: 3243 }],
     },
   },
   {
@@ -846,43 +876,20 @@ export const KOREA_MOBILE_PAY_ITEMS: KoreaMobilePayItem[] = [
     rateDisplay: '最高 15%',
     rateSubText: '未扣發卡行手續費',
     rateValue: 15,
-    capText: '約 NT$2,000／月',
+    capText: '約 NT$2,000／月（待核實）',
     redemption: 'LINE POINTS',
     summary:
-      'LINE Pay。指定吃喝補給店。活動 5%（100 點）＋Visa 加碼 10%（200 點）。須同意行銷資訊提供政策。各加碼有總量限制，額滿即停；未計入各發卡行回饋。',
+      'LINE Pay。2027/1/1–3/31 指定吃喝補給店活動 5%＋Visa 加碼 10%。須同意行銷資訊提供政策，未計入各發卡行回饋。⏳ 官網活動注意事項折疊區塊未能讀取，各加碼單帳號月上限與總池待核實。',
     links: [
       {
         text: '活動條款',
-        href: 'https://web-tw-pay.line.me/cms/event/template1.3/d51d21d6-a185-4b3e-90b5-c22310f98f33',
+        href: 'https://web-tw-pay.line.me/cms/event/template1.3/d8c6595a-5a73-438d-98d4-375ef1a11f73',
       },
     ],
-    period: '2026-12-31',
+    period: '2027-03-31',
     calcRule: {
       baseRate: 0,
       tiers: [{ bonusRate: 0.15, capSpendTwd: 2000 }],
-    },
-  },
-  {
-    id: 'kr-qr-easywallet',
-    name: '悠遊付錢包／連結銀行帳戶',
-    providerTag: 'easywallet',
-    rateDisplay: '淨回饋 10.5%',
-    rateSubText: '回饋 10.5% · 手續費 0%',
-    rateValue: 10.5,
-    capText: '約 NT$5,714／階段',
-    redemption: '悠遊付回饋金',
-    summary:
-      '悠遊付錢包／銀行帳戶（不適用信用卡）。限韓國 TWQR 特約店家（對店員說 Paybooc），免 1.5% 費實領最高 12%；12 月拆 12/1–12/23 與 12/24–12/31 兩階段，每會員每階段上限 NT$600（全月最高 NT$1,200）。',
-    links: [
-      {
-        text: '活動條款',
-        href: 'https://www.easycard.com.tw/offer?cls=1506473490,1506473503,1508721809,&id=1786529493',
-      },
-    ],
-    period: '2026-12-31',
-    calcRule: {
-      baseRate: 0,
-      tiers: [{ bonusRate: 0.105, capSpendTwd: 5715 }],
     },
   },
   {
@@ -895,14 +902,14 @@ export const KOREA_MOBILE_PAY_ITEMS: KoreaMobilePayItem[] = [
     capText: '銀行加碼 NT$2,000／週',
     redemption: '全點',
     summary:
-      '全支付。限韓國 ZeroPay／HIVEX 合作店。3.5% 一般回饋＋5% 銀行加碼（國泰／將來帳戶週加碼延至 2027-01-03，每週上限 100 全點），另有總量限制，消費前確認 App 額滿公告。',
+      '全支付。限韓國 ZeroPay／HIVEX 合作店。國泰世華帳戶 +5% 官網載明至 2027-01-02；⏳ 將來銀行延長與 2027 韓國基礎回饋分頁因 JS 限制未能讀取，待核實。',
     links: [
       {
         text: '活動條款',
         href: 'https://marketing.pxpayplus.com/pxplus_marketing_page/KoreaEvent',
       },
     ],
-    period: '2027-01-03',
+    period: '2027-01-02（明日屆滿，韓國分頁待核實）',
     calcRule: {
       baseRate: 0,
       tiers: [
@@ -921,14 +928,14 @@ export const KOREA_MOBILE_PAY_ITEMS: KoreaMobilePayItem[] = [
     capText: '單筆 NT$10,000 達 850 全點',
     redemption: '全點',
     summary:
-      '全支付。限韓國 ZeroPay／HIVEX 合作店。單筆折合滿 NT$10,000，享 3.5%＋5%，與一般回饋共用每月 1,000 全點。指定銀行付款加碼另計。',
+      '全支付。限韓國 ZeroPay／HIVEX 合作店。單筆折合滿 NT$10,000，享 3.5%＋5%，與一般回饋共用每月 1,000 全點。⏳ 2027 韓國分頁 JS 未能讀取，待核實是否續辦。',
     links: [
       {
         text: '活動條款',
         href: 'https://marketing.pxpayplus.com/pxplus_marketing_page/KoreaEvent',
       },
     ],
-    period: '2026-12-31',
+    period: '2026-12-31（2027 待核實）',
     calcRule: {
       baseRate: 0,
       tiers: [{ bonusRate: 0.085, capSpendTwd: 11765 }],
@@ -944,14 +951,14 @@ export const KOREA_MOBILE_PAY_ITEMS: KoreaMobilePayItem[] = [
     capText: 'NT$10,000／筆，約 NT$28,572／月',
     redemption: '全點',
     summary:
-      '全支付。限韓國 ZeroPay／HIVEX 合作店。每筆上限 350 全點，每月上限 1,000 全點，與滿萬方案共用。',
+      '全支付。限韓國 ZeroPay／HIVEX 合作店。每筆上限 350 全點，每月上限 1,000 全點，與滿萬方案共用。⏳ 2027 韓國分頁 JS 未能讀取，待核實是否續辦。',
     links: [
       {
         text: '活動條款',
         href: 'https://marketing.pxpayplus.com/pxplus_marketing_page/KoreaEvent',
       },
     ],
-    period: '2026-12-31',
+    period: '2026-12-31（2027 待核實）',
     calcRule: {
       baseRate: 0,
       tiers: [{ bonusRate: 0.035, capSpendTwd: 28572 }],

@@ -22,7 +22,7 @@ export const DOMESTIC_UNIVERSAL_SECTIONS: DomesticTableSection[] = [
         id: 'sinopac-sport-mobile',
         name: '永豐 SPORT 卡',
         redemption: '豐點，折抵信用卡帳單',
-        period: '至 2026-12-31',
+        period: '至 2027-06-30',
         filterTags: ['apple'],
         tiers: [
           {
@@ -35,6 +35,7 @@ export const DOMESTIC_UNIVERSAL_SECTIONS: DomesticTableSection[] = [
               '帳單電子化後基本 1%，未設定只有 0.3%。運動、指定支付與自扣條件均先不計。',
               '一般最高 2%、指定支付最高 5%。註冊大咖 APP、串接運動、每月達 10,000 大卡或 Apple Watch 10 次圓滿畫圈，另需永豐／京城自扣。',
               '年費：牌告 NT$3,000。電子／行動帳單可免。',
+              '2027/1/1 起停止受理申辦新卡（既有卡友權益照常）。',
             ],
             links: [
               {
@@ -57,18 +58,19 @@ export const DOMESTIC_UNIVERSAL_SECTIONS: DomesticTableSection[] = [
         id: 'esun-unicard-mobile',
         name: '玉山 Unicard',
         redemption: '玉山 e point，折抵符合資格的消費',
-        period: '至 2026-12-31',
-        filterTags: ['line', 'jko', 'ipass'],
+        period: '至 2027-06-30',
+        filterTags: ['line', 'ipass'],
         tiers: [
           {
             tierLabel: 'UP 選',
             rateDisplay: '4.5%',
             rateValue: 4.5,
             capText: '約 NT$142,858／月',
-            summary: '指定錢包，UP 選每月 149 點或達免訂閱門檻。',
+            summary: '指定錢包（2027H1 已移除街口支付），UP 選每月 199 點或達免訂閱門檻。',
             details: [
               'e 化可拿 0.3%，加上玉山臺幣帳戶自扣後基本回饋共 1%。',
-              '百大指定最高 3%／3.5%／4.5%。4.5% 需完成 UP 選指定任務或每月 149 點，與基本 1% 合計（加碼上限 5,000 點／月）。',
+              '百大指定最高 3%／3.5%／4.5%。4.5% 需完成 UP 選指定任務或每月 199 點，與基本 1% 合計（加碼上限 5,000 點／月）。',
+              '2027/1/1 起街口支付已移出百大指定消費（保留玉山 Wallet、LINE Pay、全支付、悠遊付、全盈+PAY、iPASS MONEY、icash Pay、支付寶）。',
               '年費：牌告 NT$3,000。e 化、自扣或每年任消費可免。',
             ],
             links: [
@@ -80,8 +82,8 @@ export const DOMESTIC_UNIVERSAL_SECTIONS: DomesticTableSection[] = [
             calcRule: {
               baseRate: 0.01,
               tiers: [{ bonusRate: 0.035, capSpendTwd: 142857 }],
-              monthlyFeeTwd: 149,
-              note: '已扣除 UP 選每月 149 點訂閱成本（若達免訂閱門檻則實拿再 +149）',
+              monthlyFeeTwd: 199,
+              note: '已扣除 UP 選每月 199 點訂閱成本（若達免訂閱門檻則實拿再 +199）',
             },
           },
           {
@@ -111,7 +113,7 @@ export const DOMESTIC_UNIVERSAL_SECTIONS: DomesticTableSection[] = [
         id: 'kgi-morebuy-mobile',
         name: '凱基魔 BUY 卡',
         redemption: '500 點可換 NT$500 刷卡金',
-        period: '至 2026-12-31',
+        period: '至 2027-12-31',
         filterTags: ['line', 'jko'],
         tiers: [
           {
@@ -155,6 +157,7 @@ export const DOMESTIC_UNIVERSAL_SECTIONS: DomesticTableSection[] = [
               '一般消費 0.3%。加碼須在 Richart Life 切對方案。LEVEL2 需台新自扣生效或符合新卡限期禮遇。',
               'LEVEL2 天天刷／好饗刷等 3.3%，LINE Pay 2.3% 或指定台新 Pay 3.8%。一般假日刷 2%，均有排除項目。',
               '首年免年費。次年台新電子／行動簡訊帳單生效可免。',
+              '2027/1/1–2027/3/31 推 Chill 刷 2.0（最高 10%）；Pay 著刷 LINE Pay 可於 Richart Life 領券疊加至最高 3.0%。',
             ],
             links: [
               {
@@ -251,7 +254,7 @@ export const DOMESTIC_UNIVERSAL_SECTIONS: DomesticTableSection[] = [
         id: 'sinopac-daway-mobile',
         name: '永豐 DAWAY 卡',
         redemption: 'LINE POINTS，後續消費折抵',
-        period: '至 2026-12-31',
+        period: '至 2027-06-30',
         filterTags: ['line'],
         tiers: [
           {
@@ -281,28 +284,29 @@ export const DOMESTIC_UNIVERSAL_SECTIONS: DomesticTableSection[] = [
         id: 'ubot-laidian-mobile',
         name: '聯邦賴點卡',
         redemption: 'LINE POINTS',
-        period: '至 2026-12-31',
+        period: '至 2027-06-30',
         filterTags: ['line'],
         tiers: [
           {
             rateDisplay: '2%',
             rateValue: 2,
-            capText: 'NT$20,000／月',
-            summary: 'LINE Pay，單筆滿 NT$100。電子帳單加綁卡。',
+            capText: 'NT$60,000／月',
+            summary: 'LINE Pay，單筆滿 NT$100。2027H1 起須聯邦帳戶自扣並完成活動登錄（加碼 1% 月上限 600 點）。',
             details: [
-              '國內一般 1%。需電子帳單並綁定 LINE Pay。',
-              '偶數日與新戶另有活動。',
-              '年費及減免見官網。',
+              '國內一般 1% 無上限，需電子帳單並綁定台灣 LINE Pay。',
+              '國內 LINE Pay 加碼 1%（單筆滿 NT$100、月上限 600 點）自 2027/1/1 起須聯邦帳戶自扣且完成活動登錄；偶數日指定通路另享 +5%（月上限 100 點、總上限 100 萬點）。',
+              '年費：正卡 NT$2,000、附卡 NT$1,000；首年免，電子帳單或年刷滿 NT$6 萬免次年年費。',
             ],
             links: [
               {
                 text: '銀行條款',
-                href: 'https://activity.ubot.com.tw/2026LaiDianCard/index.htm',
+                href: 'https://activity.ubot.com.tw/2027LaiDianCard/index.htm',
               },
             ],
             calcRule: {
               baseRate: 0.01,
-              tiers: [{ bonusRate: 0.01, capSpendTwd: 20000 }],
+              tiers: [{ bonusRate: 0.01, capSpendTwd: 60000 }],
+              note: '2027H1 起加碼 1% 須聯邦帳戶自扣並完成活動登錄',
             },
           },
         ],
@@ -319,23 +323,23 @@ export const DOMESTIC_UNIVERSAL_SECTIONS: DomesticTableSection[] = [
         id: 'esun-unicard-pxmart',
         name: '玉山 Unicard',
         redemption: '玉山 e point，折抵符合資格的消費',
-        period: '至 2026-12-31',
+        period: '至 2027-06-30',
         tiers: [
           {
             rateDisplay: '10%',
             rateValue: 10,
             capText: '單筆 NT$1,000／每週三',
             summary:
-              '玉山 Wallet 先領優惠。全支付或 PX Pay 綁卡於大全聯門市，週三單筆滿 NT$1,000 給 100 點，每戶每週三上限 100 點。中和店自 10/1 適用；中崙店後續適用日期請向銀行確認。',
+              '玉山 Wallet 先領優惠（領取時間 2026/12/31 12:00–2027/6/30 23:59）。全支付或 PX Pay 綁卡於大全聯門市，週三單筆滿 NT$1,000 給 100 點，每戶每週三上限 100 點。',
             details: [
               'e 化可拿 0.3%，加自扣基本 1%。',
-              '百大指定最高 3%／3.5%／4.5%。4.5% 需完成 UP 選指定任務或每月 149 點，與基本 1% 合計。',
+              '百大指定最高 3%／3.5%／4.5%。4.5% 需完成 UP 選指定任務或每月 199 點，與基本 1% 合計。',
               '年費：牌告 NT$3,000。e 化、自扣或每年任消費可免。',
             ],
             links: [
               {
                 text: '銀行條款',
-                href: 'https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/unicard',
+                href: 'https://event.esunbank.com.tw/credit/unicard-pxmart/index.html',
               },
             ],
             calcRule: {
@@ -408,7 +412,7 @@ export const DOMESTIC_UNIVERSAL_SECTIONS: DomesticTableSection[] = [
         id: 'esun-unicard-online',
         name: '玉山 Unicard',
         redemption: '玉山 e point，折抵符合資格的消費',
-        period: '至 2026-12-31',
+        period: '至 2027-06-30',
         tiers: [
           {
             tierLabel: 'UP 選',
@@ -418,7 +422,7 @@ export const DOMESTIC_UNIVERSAL_SECTIONS: DomesticTableSection[] = [
             summary: '指定電商，UP 選。',
             details: [
               'e 化可拿 0.3%，加自扣基本 1%。',
-              '百大指定最高 3%／3.5%／4.5%。4.5% 需完成 UP 選指定任務或每月 149 點，與基本 1% 合計。',
+              '百大指定最高 3%／3.5%／4.5%。4.5% 需完成 UP 選指定任務或每月 199 點，與基本 1% 合計。',
               '年費：牌告 NT$3,000。e 化、自扣或每年任消費可免。',
             ],
             links: [
@@ -430,7 +434,7 @@ export const DOMESTIC_UNIVERSAL_SECTIONS: DomesticTableSection[] = [
             calcRule: {
               baseRate: 0.01,
               tiers: [{ bonusRate: 0.035, capSpendTwd: 142857 }],
-              monthlyFeeTwd: 149,
+              monthlyFeeTwd: 199,
             },
           },
           {
@@ -573,7 +577,7 @@ export const DOMESTIC_UNIVERSAL_SECTIONS: DomesticTableSection[] = [
         id: 'fubon-momo-online',
         name: '台北富邦 momo 卡',
         redemption: 'mo 幣，momo 消費折抵',
-        period: '至 2026-12-31',
+        period: '至 2027-01 帳單（常態期官網待更新）',
         tiers: [
           {
             rateDisplay: '3%',
@@ -583,7 +587,7 @@ export const DOMESTIC_UNIVERSAL_SECTIONS: DomesticTableSection[] = [
             details: [
               '店外合格一般消費 1% 現金，momo 通路依 2026/10–2027/1 結帳帳單規定上限暫升為 2,000 mo 幣（常態 1,000 mo 幣）。',
               '依官網舉例二，momo 通路達當期 mo 幣上限後不再回饋（0%，不給店外 1%），且 momo 分期交易不回饋。',
-              '年費：牌告 NT$1,800。次年年刷滿 NT$6 萬或 12 次免；2026 年底前另可電子帳單等方式免。',
+              '年費：牌告 NT$1,800。次年年刷滿 NT$6 萬或 12 次免；2026 年底前另可電子帳單等方式免（2027 常態減免條件待官網更新）。',
             ],
             links: [
               {
@@ -602,7 +606,7 @@ export const DOMESTIC_UNIVERSAL_SECTIONS: DomesticTableSection[] = [
         id: 'tcb-icash-online',
         name: '合作金庫夢想藍 icash 卡',
         redemption: '刷卡金，折抵帳單',
-        period: '至 2026-12-31',
+        period: '至 2027-06-30',
         tiers: [
           {
             rateDisplay: '3%',
@@ -610,7 +614,7 @@ export const DOMESTIC_UNIVERSAL_SECTIONS: DomesticTableSection[] = [
             capText: 'NT$7,500／帳單期',
             summary: '銀行認列的合格網購。',
             details: [
-              '國內一般 1%，無最低消費門檻。銀行判定的合格網購再加碼（活動期間 2026/7/1–2026/12/31）。',
+              '國內一般 1%，無最低消費門檻。銀行判定的合格網購再加碼（活動期間 2027/1/1–2027/6/30）。',
               '一般網購 3%＝1%＋2%，不必另開指定帳戶。實體購物不當作網購。',
               '年費：牌告 NT$1,800。電子帳單免，或前一年刷滿 NT$8 萬或 8 筆。',
             ],
@@ -638,7 +642,7 @@ export const DOMESTIC_UNIVERSAL_SECTIONS: DomesticTableSection[] = [
         id: 'sinopac-dawho-general',
         name: '永豐 DAWHO 大戶卡',
         redemption: '匯入大戶數位帳戶',
-        period: '至 2026-12-31',
+        period: '至 2027-06-30',
         tiers: [
           {
             tierLabel: '大戶 Plus',
@@ -648,13 +652,17 @@ export const DOMESTIC_UNIVERSAL_SECTIONS: DomesticTableSection[] = [
             summary: '大戶 Plus、指定帳戶自扣及電子帳單。',
             details: [
               '國內一般 1% 須有大戶數位臺幣帳戶收回饋。',
-              '大戶 3.5%／大戶 Plus 5%。須符合資產或證券分級任務，且大戶帳戶自扣成功及電子帳單生效。',
+              '大戶 3.5%／大戶 Plus 5%（2027/1/1–2027/6/30）。須符合資產或證券分級任務，且大戶帳戶自扣成功及電子帳單生效。',
               '年費：牌告 NT$3,000。電子／行動帳單可免，或年滿 NT$15 萬／12 筆。',
             ],
             links: [
               {
                 text: '銀行條款',
                 href: 'https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/DAWHO.html',
+              },
+              {
+                text: '2027H1 活動頁',
+                href: 'https://dawho.tw/hot/2027h1offer/',
               },
             ],
             calcRule: {
@@ -715,7 +723,7 @@ export const DOMESTIC_UNIVERSAL_SECTIONS: DomesticTableSection[] = [
         id: 'sinopac-sport-general',
         name: '永豐 SPORT 卡',
         redemption: '豐點，折抵信用卡帳單',
-        period: '至 2026-12-31',
+        period: '至 2027-06-30',
         tiers: [
           {
             rateDisplay: '2%',
@@ -726,6 +734,7 @@ export const DOMESTIC_UNIVERSAL_SECTIONS: DomesticTableSection[] = [
               '帳單電子化後基本 1%，未設定只有 0.3%。',
               '一般最高 2%（基本 1%＋運動加碼 1%）。註冊大咖 APP、串接運動、每月達 10,000 大卡或 Apple Watch 10 次圓滿畫圈，另需永豐／京城自扣。',
               '年費：牌告 NT$3,000。電子／行動帳單可免。',
+              '2027/1/1 起停止受理申辦新卡（既有卡友權益照常）。',
             ],
             links: [
               {
@@ -818,7 +827,7 @@ export const PERSONAL_ITEMS_BY_FILTER: Record<string, CardRankingItem[]> = {
       id: 'p-sport',
       name: '永豐 SPORT 卡',
       redemption: '豐點，折抵信用卡帳單',
-      period: '至 2026-12-31',
+      period: '至 2027-06-30',
       tiers: [
         {
           rateDisplay: '5%',
@@ -830,6 +839,7 @@ export const PERSONAL_ITEMS_BY_FILTER: Record<string, CardRankingItem[]> = {
             '帳單電子化後基本 1%，未設定只有 0.3%。運動、指定支付與自扣條件均先不計。',
             '一般最高 2%、指定支付最高 5%。註冊大咖 APP、串接運動、每月達 10,000 大卡或 Apple Watch 10 次圓滿畫圈，另需永豐／京城自扣。',
             '牌告 NT$3,000。電子／行動帳單可免。',
+            '2027/1/1 起停止受理申辦新卡（既有卡友權益照常）。',
           ],
           links: [
             {
@@ -851,7 +861,7 @@ export const PERSONAL_ITEMS_BY_FILTER: Record<string, CardRankingItem[]> = {
       id: 'p-unicard',
       name: '玉山 Unicard',
       redemption: '玉山 e point，折抵符合資格的消費',
-      period: '至 2026-12-31',
+      period: '至 2027-06-30',
       tiers: [
         {
           tierLabel: 'UP 選',
@@ -859,10 +869,10 @@ export const PERSONAL_ITEMS_BY_FILTER: Record<string, CardRankingItem[]> = {
           rateValue: 4.5,
           capText: '約 NT$142,858／月',
           summary:
-            'LINE Pay／街口支付。指定錢包，UP 選每月 149 點或達免訂閱門檻。',
+            'LINE Pay（2027H1 已移除街口支付）。指定錢包，UP 選每月 199 點或達免訂閱門檻。',
           details: [
             'e 化可拿 0.3%。你已確認 e 化及玉山臺幣帳戶自扣，適合我以 1% 為基準。',
-            '百大指定最高 3%／3.5%／4.5%。4.5% 需完成 UP 選指定任務或每月 149 點，與基本 1% 合計。',
+            '百大指定最高 3%／3.5%／4.5%。4.5% 需完成 UP 選指定任務或每月 199 點，與基本 1% 合計。',
             '牌告 NT$3,000。e 化、自扣或每年任消費可免。',
           ],
           links: [
@@ -874,7 +884,7 @@ export const PERSONAL_ITEMS_BY_FILTER: Record<string, CardRankingItem[]> = {
           calcRule: {
             baseRate: 0.01,
             tiers: [{ bonusRate: 0.035, capSpendTwd: 142857 }],
-            monthlyFeeTwd: 149,
+            monthlyFeeTwd: 199,
           },
         },
         {
@@ -883,7 +893,7 @@ export const PERSONAL_ITEMS_BY_FILTER: Record<string, CardRankingItem[]> = {
           rateValue: 3.5,
           capText: 'NT$40,000／月',
           summary:
-            'LINE Pay／街口支付。指定錢包，任意選最多 8 家。兩方案均含 e 化與自扣的 1%。',
+            'LINE Pay（2027H1 已移除街口支付）。指定錢包，任意選最多 8 家。兩方案均含 e 化與自扣的 1%。',
           details: ['任意選最多選定 8 家指定通路。'],
           links: [
             {
@@ -990,7 +1000,7 @@ export const PERSONAL_ITEMS_BY_FILTER: Record<string, CardRankingItem[]> = {
       id: 'p-daway',
       name: '永豐 DAWAY 卡',
       redemption: 'LINE POINTS，後續消費折抵',
-      period: '至 2026-12-31',
+      period: '至 2027-06-30',
       tiers: [
         {
           rateDisplay: '2%',
@@ -1015,35 +1025,6 @@ export const PERSONAL_ITEMS_BY_FILTER: Record<string, CardRankingItem[]> = {
         },
       ],
     },
-    {
-      id: 'p-laidian',
-      name: '聯邦賴點卡',
-      redemption: 'LINE POINTS',
-      period: '至 2026-12-31',
-      tiers: [
-        {
-          rateDisplay: '2%',
-          rateValue: 2,
-          capText: 'NT$20,000／月',
-          summary: 'LINE Pay。LINE Pay，單筆滿 NT$100。電子帳單加綁卡。',
-          details: [
-            '國內一般 1%。需電子帳單並綁定 LINE Pay。',
-            '偶數日與新戶另有活動。',
-            '年費及減免見官網。',
-          ],
-          links: [
-            {
-              text: '銀行條款',
-              href: 'https://activity.ubot.com.tw/2026LaiDianCard/index.htm',
-            },
-          ],
-          calcRule: {
-            baseRate: 0.01,
-            tiers: [{ bonusRate: 0.01, capSpendTwd: 20000 }],
-          },
-        },
-      ],
-    },
   ],
   line: [],
   jko: [],
@@ -1053,7 +1034,7 @@ export const PERSONAL_ITEMS_BY_FILTER: Record<string, CardRankingItem[]> = {
       id: 'p-hsr-unicard',
       name: '玉山 Unicard',
       redemption: '玉山 e point，折抵符合資格的消費',
-      period: '至 2026-12-31',
+      period: '至 2027-06-30',
       personalReason:
         '高鐵和合格行動支付可以集中刷同一張卡，兩類消費共用指定通路加碼上限。',
       tiers: [
@@ -1066,7 +1047,7 @@ export const PERSONAL_ITEMS_BY_FILTER: Record<string, CardRankingItem[]> = {
             'UP 選。高鐵須符合指定通路，使用電子帳單與玉山自扣。在玉山 Wallet 訂閱。試算按每月訂閱扣點，或採你確認的免訂閱費資格。',
           details: [
             'e 化可拿 0.3%。你已確認 e 化及玉山臺幣帳戶自扣，適合我以 1% 為基準。',
-            '百大指定最高 3%／3.5%／4.5%。4.5% 需完成 UP 選指定任務或每月 149 點，與基本 1% 合計。',
+            '百大指定最高 3%／3.5%／4.5%。4.5% 需完成 UP 選指定任務或每月 199 點，與基本 1% 合計。',
             '牌告 NT$3,000。e 化、自扣或每年任消費可免。',
           ],
           links: [
@@ -1078,7 +1059,7 @@ export const PERSONAL_ITEMS_BY_FILTER: Record<string, CardRankingItem[]> = {
           calcRule: {
             baseRate: 0.01,
             tiers: [{ bonusRate: 0.035, capSpendTwd: 142857 }],
-            monthlyFeeTwd: 149,
+            monthlyFeeTwd: 199,
           },
         },
         {
@@ -1140,10 +1121,10 @@ export const PERSONAL_ITEMS_BY_FILTER: Record<string, CardRankingItem[]> = {
 
 // Derive LINE Pay / 街口支付 / Apple Pay views directly from `common` (avoid duplication)
 PERSONAL_ITEMS_BY_FILTER.line = PERSONAL_ITEMS_BY_FILTER.common.filter((item) =>
-  ['p-unicard', 'p-ubear', 'p-richart', 'p-daway', 'p-laidian'].includes(item.id),
+  ['p-unicard', 'p-ubear', 'p-richart', 'p-daway'].includes(item.id),
 );
 PERSONAL_ITEMS_BY_FILTER.jko = PERSONAL_ITEMS_BY_FILTER.common.filter((item) =>
-  ['p-unicard', 'p-ubear', 'p-diamond'].includes(item.id),
+  ['p-ubear', 'p-diamond'].includes(item.id),
 );
 PERSONAL_ITEMS_BY_FILTER.apple = PERSONAL_ITEMS_BY_FILTER.common.filter(
   (item) => item.id === 'p-sport',
@@ -1166,50 +1147,38 @@ export const DOMESTIC_GUIDE_ACCORDIONS: GuideAccordion[] = [
       {
         cardName: '滙豐現金回饋御璽卡',
         description:
-          '前 12 個月未持有滙豐正／附卡，線上申辦並勾選電子／行動帳單。核卡 30 天內登入 HSBC Card+ 且一般消費滿 NT$5,000，享 NT$1,000 刷卡金。',
-        deadline: '2026-12-31',
-      },
-      {
-        cardName: '玉山 Unicard',
-        description:
-          '國內指定餐飲當月滿 NT$5,000 且在玉山 Wallet 領取，加碼 3%，每月最多 300 點。',
-        deadline: '2026-12-31',
+          '前 12 個月未持有滙豐正／附卡，線上申辦並勾選電子／行動帳單。核卡 30 天內登入 HSBC Card+ 且一般消費滿 NT$3,000，享 NT$500 刷卡金。',
+        deadline: '2027-03-31',
       },
       {
         cardName: '玉山 U Bear',
         description:
-          '7-ELEVEN 實體店面綁 icash Pay 並完成登錄，符合資格可享 6% OPENPOINT，每月最多 200 點。',
-        deadline: '2026-12-31',
+          '7-ELEVEN 實體店面綁 icash Pay 並完成登錄，符合資格可享 6% OPENPOINT，每歸戶每月最多 200 點；每月限量 7,000 名（當月 15 日 10:00 開放登錄）。',
+        deadline: '2027-06-30',
       },
       {
         cardName: '台新 Richart 卡',
         description:
-          'Chill 刷指定餐飲／生活品牌最高 10%，須適用品牌、切方案及 LEVEL2。',
-        deadline: '2026-12-31',
+          'Chill 刷 2.0 指定餐飲／生活品牌（新增壽司郎、藏壽司、可不可等 28 家）最高 10%，須適用品牌、切方案及 LEVEL2。',
+        deadline: '2027-03-31',
       },
       {
         cardName: '永豐 DAWHO 大戶卡',
         description:
           '新戶核卡後 30 天內以指定行動支付刷一般消費，可享 20%，上限 NT$500，限量。',
-        deadline: '2026-12-31',
-      },
-      {
-        cardName: '永豐 SPORT 卡',
-        description:
-          '永豐一般新戶核卡後 30 天內指定行動支付 20%，上限 NT$500，有限量。',
-        deadline: '2026-12-31',
+        deadline: '2027-06-30',
       },
       {
         cardName: '永豐 DAWAY 卡',
         description:
-          '新戶國內 LINE Pay 最高 8%，含另加 6%、每期最多 500 點；新戶限定不入榜。',
-        deadline: '2026-12-31',
+          '2027 H1 新戶國內 LINE Pay 最高 8%（國外最高 10%），含另加 6%、每期最多 500 點；新戶限定不入榜。',
+        deadline: '2027-06-30',
       },
       {
         cardName: '滙豐 Live+ 現金回饋卡',
         description:
-          '前 12 個月未持有滙豐正／附卡，線上申辦並勾選電子／行動帳單。核卡 30 天內登入 HSBC Card+ 且一般消費滿 NT$5,000，享 NT$1,000 刷卡金。',
-        deadline: '2026-12-31',
+          '前 12 個月未持有滙豐正／附卡，線上申辦並勾選電子／行動帳單。核卡 30 天內登入 HSBC Card+ 且一般消費滿 NT$3,000，享 NT$500 刷卡金。',
+        deadline: '2027-03-31',
       },
       {
         cardName: '台北富邦 momo 卡',
@@ -1220,8 +1189,8 @@ export const DOMESTIC_GUIDE_ACCORDIONS: GuideAccordion[] = [
       {
         cardName: '合作金庫夢想藍 icash 卡',
         description:
-          '全新戶 12/31 前核卡，45 天內兩筆各滿 NT$888 並成功自動加值一次，可獲限量首刷禮。',
-        deadline: '2026-12-31',
+          '全新戶 2027/6/30 前核卡，45 天內兩筆各滿 NT$888 並成功自動加值一次，可獲限量首刷禮。',
+        deadline: '2027-06-30',
       },
       {
         cardName: '聯邦 LINE Bank 聯名卡',
@@ -1235,12 +1204,12 @@ export const DOMESTIC_GUIDE_ACCORDIONS: GuideAccordion[] = [
     id: 'unicard-breakeven',
     title: '玉山 Unicard｜UP 選何時比任意選划算？',
     paragraphs: [
-      '每月訂閱 UP 選比任意選多花 149 點時，兩個方案都適用的指定通路消費，單月刷超過 NT$14,900，UP 選才比較划算。',
+      '每月訂閱 UP 選比任意選多花 199 點時，兩個方案都適用的指定通路消費，單月刷超過 NT$19,900，UP 選才比較划算。',
       '兩個方案的基本回饋都是 1%，所以只算加碼回饋的差額。S 是每月同時符合兩個方案資格的指定通路消費。',
-      'UP 選多拿的點數 = min(S × 3.5%, 5,000) − min(S × 2.5%, 1,000) − 149',
+      'UP 選多拿的點數 = min(S × 3.5%, 5,000) − min(S × 2.5%, 1,000) − 199',
       '公式中的點數上限來自玉山當期的指定通路條款。UP 選每月加碼上限 5,000 點（約刷 NT$142,857 封頂），任意選每月加碼上限 1,000 點（約刷 NT$40,000 封頂）。結果大於 0 時，UP 選的淨回饋較高。',
-      '在打平點附近，兩個方案都還沒碰到加碼上限：S × (4.5% − 3.5%) = 149 點 → S = NT$14,900。',
-      'UP 選免訂閱條件為「上月 Unicard 刷卡滿 NT$30,000，且上月玉山平均資產達 NT$300,000」。符合時將 UP 選的訂閱點數改為 0 再比較。參數採當期方案，效期至 2026-12-31。',
+      '在打平點附近，兩個方案都還沒碰到加碼上限：S × (4.5% − 3.5%) = 199 點 → S = NT$19,900。',
+      'UP 選免訂閱條件為「上月 Unicard 刷卡滿 NT$30,000，且上月玉山平均資產達 NT$300,000」。符合時將 UP 選的訂閱點數改為 0 再比較。參數採當期方案，效期至 2027-06-30。',
     ],
   },
 ];
