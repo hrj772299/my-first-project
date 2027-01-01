@@ -43,7 +43,7 @@ test('collectAuditSnapshot and buildAuditMarkdown run cleanly against live card 
     windowDays: 14,
   });
 
-  assert.equal(snapshot.siteLastVerified, '2026-12-12');
+  assert.equal(snapshot.siteLastVerified, '2027-01-01');
   assert.ok(snapshot.urls.length > 20);
   assert.ok(snapshot.pendingItems.length >= 2);
 

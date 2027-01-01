@@ -12,7 +12,7 @@ import styles from '@/app/cards/cards.module.css';
 type AudienceFilter = 'all' | 'existing' | 'new';
 type TaskFilter = 'all' | 'no-task' | 'task';
 
-const DEPOSIT_START_DATE = '2026-12-12';
+const DEPOSIT_START_DATE = '2027-01-01';
 const AMOUNT_PRESETS = [50000, 100000, 300000, 500000];
 const DAY_PRESETS = [30, 90, 180];
 

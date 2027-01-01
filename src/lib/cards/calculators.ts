@@ -73,16 +73,18 @@ export function compareUnicardPlans(
   const base = spend * 0.01;
   const upBonus = Math.min(spend * 0.035, 5000);
   const anyBonus = Math.min(spend * 0.025, 1000);
-  const fee = feeWaived ? 0 : 149;
+  const fee = feeWaived ? 0 : 199;
 
   const upRaw = base + upBonus - fee;
   const anyRaw = base + anyBonus;
 
+  const rawDiff = upBonus - anyBonus - fee;
+
   return {
     upTotal: Math.round(upRaw),
     anyTotal: Math.round(anyRaw),
-    netDiff: Math.round(upBonus - anyBonus - fee),
-    recommendUp: upBonus - anyBonus - fee > 0,
+    netDiff: Math.round(rawDiff),
+    recommendUp: rawDiff > 1e-9,
   };
 }
 

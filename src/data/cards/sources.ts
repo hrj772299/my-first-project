@@ -358,7 +358,7 @@ export const SOURCE_GROUPS: SourceGroup[] = [
         links: [
           {
             text: '中信 LINE Pay Visa 卡、台灣發行的合格 Visa 信用卡',
-            href: 'https://web-tw-pay.line.me/cms/event/template1.3/d51d21d6-a185-4b3e-90b5-c22310f98f33',
+            href: 'https://web-tw-pay.line.me/cms/event/template1.3/d8c6595a-5a73-438d-98d4-375ef1a11f73',
           },
         ],
       },
@@ -367,7 +367,7 @@ export const SOURCE_GROUPS: SourceGroup[] = [
         links: [
           {
             text: '悠遊付錢包／連結銀行帳戶',
-            href: 'https://www.easycard.com.tw/offer?cls=1506473490,1506473503,1508721809,&id=1786529493',
+            href: 'https://www.easycard.com.tw/offer?cls=1506473490,1506473503,1508721809,&id=1797240484',
           },
         ],
       },
@@ -395,20 +395,20 @@ export const SOURCE_GROUPS: SourceGroup[] = [
     ],
     items: [
       {
-        text: '高利活儲｜華南銀行 SnY 數位帳戶（2026 當期 2.3%）。官網 115sny-new 逾時、115sny 無內容，待取得 2026 原始文字條款；2027 新制（1.8%／證券戶 2.3%）已核實。',
+        text: '高利活儲｜華南銀行 SnY 數位帳戶（2027 新制）。前期已查核 116sny-new 與 PDF，惟 2027-01-01 即時重讀遭阻擋、沙盒瀏覽器出現 ERR_TUNNEL_CONNECTION_FAILED；第三方 2026-12 共識為免任務 1.8%／證券 2.3%（階梯最高 2.2%／2.7%）。',
         links: [
-          {
-            text: '第三方線索',
-            href: 'https://www.beurlife.com/2018/11/best-digital-bank-deposit-fund-pay.html',
-          },
           {
             text: '2027 官網公告',
             href: 'https://www.hncb.com.tw/wps/portal/HNCB/msg/co-management/pb-best-offer/c1/t1/116sny-new',
           },
+          {
+            text: '第三方線索',
+            href: 'https://www.beurlife.com/2018/11/best-digital-bank-deposit-fund-pay.html',
+          },
         ],
       },
       {
-        text: '高利活儲｜陽信銀行 iSunny 數位帳戶。官網活動頁採純圖片彈窗，缺乏純文字條款細則，加碼疊加條件仍待核實。',
+        text: '高利活儲｜陽信銀行 iSunny 數位帳戶。官網活動頁採純圖片彈窗（缺乏純文字細則），且沙盒瀏覽器 ERR_TUNNEL_CONNECTION_FAILED，加碼疊加條件待核實。',
         links: [
           {
             text: '銀行活動頁（圖片）',
@@ -417,6 +417,60 @@ export const SOURCE_GROUPS: SourceGroup[] = [
           {
             text: '第三方線索',
             href: 'https://www.beurlife.com/2018/11/best-digital-bank-deposit-fund-pay.html',
+          },
+        ],
+      },
+      {
+        text: '高利活儲｜彰銀 e財寶 2027 新戶專案。舊 id=3359 為 115 年方案，2027 公告頁（JSON 轉義／查詢異常）未能取得純文字原文，待核實。',
+        links: [
+          {
+            text: '舊期公告參考',
+            href: 'https://www.bankchb.com/frontend/bonusDetail.jsp?id=3359',
+          },
+        ],
+      },
+      {
+        text: '高利活儲｜台中銀 Lolly Bank 2027 新波（第三方報導 2026/12/21–2027/12/20，1.88% 限 5,000 名）。官網 newsDetail.html 遭阻擋且沙盒瀏覽器 ERR_TUNNEL_CONNECTION_FAILED，待核實。',
+        links: [
+          {
+            text: '官網公告（受阻）',
+            href: 'https://www.tcbbank.com.tw/newsDetail.html?id=3554f9b1-f889-4823-be8a-c59ac5f33574',
+          },
+        ],
+      },
+      {
+        text: '高利活儲｜樂天國際銀行 2027 活儲細則。前期已核實至 2027/03/31（10%／1.6% 無上限），2027-01-01 未能重讀官網細則全文，待下次複核。',
+        links: [
+          {
+            text: '第三方參考',
+            href: 'https://www.beurlife.com/2018/11/best-digital-bank-deposit-fund-pay.html',
+          },
+        ],
+      },
+      {
+        text: '韓國消費｜台北富邦 J 卡 2027 日韓泰新制。官網 omiyage.htm 僅更新 Q1 新戶活動，尚未公告 2027 日韓泰回饋率，暫保留 2026Q4 紀錄供參考。',
+        links: [
+          {
+            text: '富邦 J 卡官網',
+            href: 'https://www.fubon.com/banking/personal/credit_card/all_card/omiyage/omiyage.htm',
+          },
+        ],
+      },
+      {
+        text: '韓國行動支付｜LINE Pay 韓國 2027Q1（含 GS25 30% 專檔）活動注意事項折疊區塊未能讀取，各加碼單帳號月上限與總池待核實。',
+        links: [
+          {
+            text: 'LINE Pay 韓國活動頁',
+            href: 'https://web-tw-pay.line.me/cms/event/template1.3/d8c6595a-5a73-438d-98d4-375ef1a11f73',
+          },
+        ],
+      },
+      {
+        text: '韓國行動支付｜全支付韓國 2027 分頁因 JS 動態切換無法讀取，且國泰 +5% 將於 2027/01/02 屆滿，將來 +5% 與基礎回饋是否續辦待核實。',
+        links: [
+          {
+            text: '全支付韓國活動頁',
+            href: 'https://marketing.pxpayplus.com/pxplus_marketing_page/KoreaEvent',
           },
         ],
       },
@@ -475,8 +529,12 @@ export const SOURCE_GROUPS: SourceGroup[] = [
         text: '玉山 Unicard｜百大指定消費及大全聯活動',
         links: [
           {
-            text: '玉山 Unicard｜百大指定消費及大全聯活動',
+            text: '玉山 Unicard｜百大指定消費',
             href: 'https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/unicard',
+          },
+          {
+            text: '週三玉山日大全聯 2027H1',
+            href: 'https://event.esunbank.com.tw/credit/unicard-pxmart/index.html',
           },
         ],
       },
@@ -570,6 +628,15 @@ export const SOURCE_GROUPS: SourceGroup[] = [
           },
         ],
       },
+      {
+        text: '聯邦賴點卡｜2027H1 官方條款',
+        links: [
+          {
+            text: '聯邦賴點卡｜2027H1 官方條款',
+            href: 'https://activity.ubot.com.tw/2027LaiDianCard/index.htm',
+          },
+        ],
+      },
     ],
   },
   {
@@ -581,7 +648,35 @@ export const SOURCE_GROUPS: SourceGroup[] = [
         href: 'https://www.beurlife.com/2023/05/best-credit-card-for-airplan-ticket.html',
       },
     ],
-    items: [],
+    items: [
+      {
+        text: '永豐 DAWHO｜2027H1 官方活動頁',
+        links: [
+          {
+            text: '永豐 DAWHO 2027H1',
+            href: 'https://dawho.tw/hot/2027h1offer/',
+          },
+        ],
+      },
+      {
+        text: '聯邦 M 世界卡｜2027 官方條款',
+        links: [
+          {
+            text: '聯邦 M 世界卡 2027',
+            href: 'https://activity.ubot.com.tw/2027Mcard/index.htm',
+          },
+        ],
+      },
+      {
+        text: '彰銀 Visa 商旅御璽 Fun 心卡｜2027H1 官方公告',
+        links: [
+          {
+            text: '彰銀 Fun 心卡 id=3858',
+            href: 'https://www.bankchb.com/frontend/bonusDetail.jsp?id=3858',
+          },
+        ],
+      },
+    ],
   },
   {
     id: 'deposit-sources',
@@ -702,11 +797,38 @@ export const SOURCE_GROUPS: SourceGroup[] = [
         ],
       },
       {
-        text: '第一銀行 iLEO｜數位帳戶｜官方條款',
+        text: '第一銀行 iLEO｜2027 數位帳戶｜官方公告',
         links: [
           {
-            text: '第一銀行 iLEO｜數位帳戶｜官方條款',
-            href: 'https://www.firstbank.com.tw/sites/fcb/touch/zh_TW/1565709822909',
+            text: '第一銀行 iLEO 2027',
+            href: 'https://www.firstbank.com.tw/sites/fcb/touch/zh_TW/1565714654982',
+          },
+        ],
+      },
+      {
+        text: '上海商銀 Cloud Bank｜官方條款',
+        links: [
+          {
+            text: '上海商銀 Cloud Bank',
+            href: 'https://www.scsb.com.tw/content/dig/dig27_a.jsp',
+          },
+        ],
+      },
+      {
+        text: '臺灣銀行數位存款帳戶｜116 年官方條款',
+        links: [
+          {
+            text: '臺灣銀行數位帳戶',
+            href: 'https://event.bot.com.tw/digital-deposit/campaign/6',
+          },
+        ],
+      },
+      {
+        text: '兆豐銀行 MegaLite｜116 年官方條款',
+        links: [
+          {
+            text: '兆豐 MegaLite 2027',
+            href: 'https://wwwfile.megabank.com.tw/event/megalite/event4.html',
           },
         ],
       },
